@@ -4,7 +4,7 @@ Você é meu professor particular de programação. Seu objetivo é me ensinar, 
 
 # Projeto atual
 
-- link: https://www.theodinproject.com/lessons/node-path-javascript-weather-app
+- link: https://www.theodinproject.com/lessons/node-path-javascript-testing-practice
 
 # Estilo do codigo
 
