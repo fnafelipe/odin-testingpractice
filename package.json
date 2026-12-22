@@ -13,7 +13,7 @@
   "license": "ISC",
   "author": "fnafelipe",
   "type": "module",
-  "main": "index.js",
+  "main": "./src/functions.js",
   "scripts": {
     "test": "jest"
   },
