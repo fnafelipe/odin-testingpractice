@@ -21,4 +21,23 @@ export const calculator = {
   },
 };
 
+export function caesarCipher(string, shift) {
+  const ALPHABET = "abcdefghijklmnopqrstuvwxyz";
 
+  return string
+    .split("")
+    .map((char) => {
+      const index = ALPHABET.indexOf(char.toLowerCase());
+
+      if (index === -1) return char;
+
+      const cipheredIndex = (((index + shift) % 26) + 26) % 26;
+
+      const cipheredChar = ALPHABET[cipheredIndex];
+
+      if (char === char.toUpperCase()) return cipheredChar.toUpperCase();
+
+      return cipheredChar;
+    })
+    .join("");
+}

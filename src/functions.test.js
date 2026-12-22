@@ -1,4 +1,9 @@
-import { capitalize, reverseString, calculator } from "./functions.js";
+import {
+  capitalize,
+  reverseString,
+  calculator,
+  caesarCipher,
+} from "./functions.js";
 
 test("capitalizes the first letter of a given string", () => {
   expect(capitalize("hello")).toBe("Hello");
@@ -22,4 +27,16 @@ test("multiply", () => {
 
 test("divide", () => {
   expect(calculator.divide(2, 5)).toBe(0.4);
+});
+
+test("cipher wrapping", () => {
+  expect(caesarCipher("xyz", 3)).toBe("abc");
+});
+
+test("cipher case preservation", () => {
+  expect(caesarCipher("HeLlO", 3)).toBe("KhOoR");
+});
+
+test("cipher punctuation", () => {
+  expect(caesarCipher("Hello, World!", 3)).toBe("Khoor, Zruog!");
 });
