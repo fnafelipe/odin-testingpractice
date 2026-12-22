@@ -1,0 +1,24 @@
+{
+  "name": "odin-testingpractice",
+  "version": "1.0.0",
+  "description": "testing practice with jest",
+  "homepage": "https://github.com/fnafelipe/odin-testingpractice#readme",
+  "bugs": {
+    "url": "https://github.com/fnafelipe/odin-testingpractice/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fnafelipe/odin-testingpractice.git"
+  },
+  "license": "ISC",
+  "author": "fnafelipe",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@babel/preset-env": "^7.29.20",
+    "jest": "^30.5.2"
+  }
+}
