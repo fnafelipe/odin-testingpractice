@@ -41,3 +41,29 @@ export function caesarCipher(string, shift) {
     })
     .join("");
 }
+
+export function analyzeArray(array) {
+  let average = 0;
+  let min = Infinity;
+  let max = -Infinity;
+  let length = 0;
+
+  for (let number of array) {
+    average += number;
+
+    if (number < min) min = number;
+
+    if (number > max) max = number;
+
+    length++;
+  }
+
+  average /= length;
+
+  return {
+    average,
+    min,
+    max,
+    length,
+  };
+}
